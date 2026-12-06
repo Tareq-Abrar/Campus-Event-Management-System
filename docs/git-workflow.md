@@ -1,0 +1,2 @@
+# Git workflow evidence checklist
+Use feature branches such as feature/events, feature/registration, feature/notifications and test/unit-tests. Open pull requests into main and request a real review if a classmate is available. Record one accepted PR and one revised PR with screenshots. For a merge conflict, edit the same README line differently on two branches, merge one, then merge the other and resolve the conflict manually. Do not claim reviews or conflict resolution until they actually happened.
