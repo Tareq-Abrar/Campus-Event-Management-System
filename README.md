@@ -41,4 +41,6 @@ GitHub Actions CI installs dependencies, runs non-browser tests and reports cove
 
 ## Limitations
 Academic prototype only: no authentication, email/SMS delivery, role-based access or production security hardening.
-Project status: Event module completed
+
+Project status: All module completed
+
